@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Expense Tracker — ERA | CODE X</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<header><span class="tag">ERA | CODE X · EVERYDAY TOOL</span><h1>Daily Expense Tracker</h1><p class="sub">Record what you spend, see today and this month at a glance, and find which category takes the most.</p></header>
+<section class="card"><div class="grid g3">
+<div><label for="amount">Amount (Rs)</label><input id="amount" type="number" min="1" placeholder="e.g. 450"></div>
+<div><label for="category">Category</label><select id="category"><option>Food</option><option>Transport</option><option>Shopping</option><option>Bills</option><option>Health</option><option>Fun</option><option>Other</option></select></div>
+<div><label for="note">Note</label><input id="note" placeholder="e.g. Lunch" maxlength="60"></div></div>
+<div class="row" style="margin-top:12px"><button id="addBtn">&#43; Add Expense</button><button id="csvBtn" class="ghost">Export CSV</button><span class="msg" id="msg"></span></div>
+<div class="grid g3" style="margin-top:14px"><div class="stat"><b id="today">Rs 0</b><span>Today</span></div><div class="stat"><b id="month">Rs 0</b><span>This month</span></div><div class="stat"><b id="count">0</b><span>Entries</span></div></div>
+<h3 style="margin:20px 0 10px">Spending by category (this month)</h3><div id="chart"></div>
+<h3 style="margin:20px 0 10px">Recent expenses</h3><div id="list"></div></section>
+<footer class="brand"><div>DEVELOPER : PROFESSOR | PARI</div><div>TEAM : ERA | FAMILY</div><a class="wa" href="https://whatsapp.com/channel/0029VbBGjOwHLHQS9vUIIl27" target="_blank" rel="noopener">&#9733; Join WhatsApp Channel</a></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
